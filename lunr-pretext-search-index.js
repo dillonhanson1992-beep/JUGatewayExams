@@ -7,7 +7,7 @@ var ptx_lunr_docs = [
   "type": "Front Matter",
   "number": "",
   "title": "Front Matter",
-  "body": "  Author X. Lastname    This is the abstract.   "
+  "body": "  Author X. Lastname    This is NOT the abstract.   "
 },
 {
   "id": "section-1",
